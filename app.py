@@ -8,3 +8,6 @@ def health():
     return repayment loan
 if __name__=="__main__"
 app.run(Debug=True)
+@app.route("/admin")
+def admin():
+    
