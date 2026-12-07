@@ -10,4 +10,5 @@ if __name__=="__main__"
 app.run(Debug=True)
 @app.route("/admin")
 def admin():
-    
+    @app.route("/loan")
+    def loan():
